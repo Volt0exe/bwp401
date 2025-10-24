@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;600;800&display=swap');
+:root{
+  --bg-start: #968989;
+  --bg-end: #494c4f;
+  --text-primary: #f3f6fa;      /* النص الأساسي */
+  --text-secondary: #cfd8e3;    /* النصوص الثانوية */
+  --card: ##cc0000;
+  --accent: #c0c0c0;            /* لون التصنيف */
+  --accent-2:#cc0000;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: linear-gradient(180deg, var(--bg-start) 0%, var(--bg-end) 100%);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.header-brand {
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: rgba(243, 246, 250, 0.92);
+}
+
+.hero {
+  padding: 2.5rem 0;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(0, 0, 0, 0.12)
+  );
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.card-event {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 5, 5, 0.02),
+    rgba(231, 6, 6, 0.01)
+  );
+  border: 3px solid rgba(0, 0, 0, 0.03);
+  transition: transform 0.18s ease;
+  color: #ffffff; 
+}
+
+.card-event:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.6);
+}
+
+.small-thumb {
+  height: 180px;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* عنوان الفعالية */
+.card-title {
+  color: #ffffff;   /*  أبيض */
+  font-weight: 600;
+}
+
+/* النصوص المختصرة داخل البطاقة */
+.card-text {
+  color: #ffffff;   /*  أبيض فاتح */
+}
+
+/* بيانات التاريخ والمكان */
+.event-meta {
+  color: #000000;   /*  رمادي فاتح مائل للأبيض */
+  font-size: 0.95rem;
+}
+
+.footer {
+  padding: 1.5rem 0;
+  color: var(--text-secondary);
+  border-top: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.btn-outline-light {
+  border-color: rgba(255, 255, 255, 0.08);
+  color: var(--text-primary);
+}
+
+.badge-cat {
+  background: var(--accent);
+  color: #081018;
+  font-weight: 600;
+}
+
+.alert-dark {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  color: var(--text-secondary);
+}
+
+.contact-card {
+  background: rgba(255, 255, 255, 0.02);
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+@media (max-width: 768px) {
+  .small-thumb {
+    height: 140px;
+  }
+  .carousel-item img {
+    height: 220px;
+  }
+}
+.text-muted {
+  color: #f3f6fa !important;
+}
+
+
+
+/* logo & navbar toggle button */
+.navbar-brand img { width:40px; height:40px; object-fit:cover; border-radius:8px; margin-inline-start:0.5rem; border:1px solid rgba(255,255,255,0.06); }
+
+/* scroll-to-top */
+#toTop { display:inline; position:fixed; right:16px; bottom:16px; z-index:9999; border-radius:10px; padding:6px 8px; }
+
+/* dark/light mode */
+body.light-mode { background: linear-gradient(180deg, #f7f9fb 0%, #e9eef5 100%); color: #0b1a2b; }
+body.light-mode .card-event { background: #ffffff; color:#0b1a2b; border:1px solid rgba(2,6,23,0.06); }
+body.light-mode .navbar-dark .navbar-nav .nav-link { color: rgba(11,26,43,0.9); }
+body.light-mode .header-brand { color: #000000; }
+
+
+.toolbar { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:1rem; }
+.toolbar .form-control, .toolbar .btn { min-width:140px; }
+
+/* quick categories */
+.quick-cats .btn { margin-inline-start:6px; margin-bottom:8px; }
+
+/* font  */
+body, h1, h2, h3, h4, h5, h6, p, .nav-link, .btn { font-family: 'Tajawal', sans-serif; }
+
+.navbar {
+  background-color: #f30606;
+}
